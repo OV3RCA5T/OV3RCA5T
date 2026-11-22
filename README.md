@@ -3,7 +3,7 @@ revamping
 
 $${\color{#8F6553}THANKS \space FOR \space 500+ \space FOLLOWERS!}$$
 
-[TUMBLR](https://clovereberry.tumblr.com) . [STRAWPAGE](https://cryptology.straw.page) . [ATABOOK](https://woody.atabook.org) . [RENTRY](https://rentry.co/cryptology) 
+[TUMBLR](https://clovereberry.tumblr.com) . [STRAWPAGE](https://cryptology.straw.page) . [ATABOOK](https://wheatley.atabook.org) . [RENTRY](https://rentry.co/cryptology) 
 
 ![Label](https://img.shields.io/badge/THE._SPACE_RANGER-78B1B3) 
 ⠀ ⠀ ![](https://komarev.com/ghpvc/?username=ZEROHORIZONS&color=B39E78&label=COWBOYS)
