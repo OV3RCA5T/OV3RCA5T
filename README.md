@@ -29,4 +29,10 @@ OK so I'm sooooo making buzz lightyear wings NO ONE CAN STOP ME I FEEL SO AWWESO
 </details>
 
 ![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry)
+
+| wowie ART BY @shrimperini |
+| ------------- |
+| <p align="center"> <img width="300" height="440" src="https://pbs.twimg.com/media/Gvwyq6VW0AAUfrm?format=webp&name=large"> </p> |
+| I LOVE CHELLEY someone be the Chell to my Wheatley please I'm begging you |
+
 </div>
