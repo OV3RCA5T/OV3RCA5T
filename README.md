@@ -28,4 +28,5 @@ OK so I'm sooooo making buzz lightyear wings NO ONE CAN STOP ME I FEEL SO AWWESO
 </p>
 </details>
 
+![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry)
 </div>
