@@ -1,7 +1,10 @@
 # SIGN MY [TREE!!!](https://decomytree.net/t/FM895m) ⭐️⭐️🎄🎄🎄🎄🎄🎄🎄🎄🎄💗💗💗💗💗
 &nbsp;<div align="center">
 
-New [Strawpage](https://brigadier.straw.page) in the works (Send gimmicks)
+ New [Strawpage](https://brigadier.straw.page) in the works (Send gimmicks)
+
+| [ATABOOK](https://wheatley.atabook.org) | [TUMBLR](https://Tumblr.com/clovereberry) |
+| ---- | ---- |
 
 $${\color{#B85621} hi \space hello. }$$
 
