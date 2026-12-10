@@ -1,12 +1,10 @@
-# COLOR MY [TREE](https://colormytree.me/2026/01KBS0Q8K483XPT2B098X563XC) ⭐️⭐️⭐️⭐️⭐️
-
-sorryyyyy I changed it cause I heard decomytree was just an ai ver of colormytree MY BAD..,
+# <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20"> COLOR MY [TREE](https://colormytree.me/2026/01KBS0Q8K483XPT2B098X563XC) ⭐️
 &nbsp;<div align="center">
 
  New [Strawpage](https://brigadier.straw.page) in the works (Send gimmicks)
 
-| [ATABOOK](https://wheatley.atabook.org) | [TUMBLR](https://Tumblr.com/clovereberry) |
-| ---- | ---- |
+| <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20"> [ATABOOK](https://wheatley.atabook.org) . [TUMBLR](https://Tumblr.com/clovereberry) <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20">|
+| ---- |
 
 $${\color{#B85621} hi \space hello. }$$
 
