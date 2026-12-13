@@ -27,7 +27,7 @@ README is a wip
 
 <div align="left">
   
-| ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#994200} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#bf6d08} 9.14 \space INTJ }$$ |
+| ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#994200} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#bf6d08} 9.14 \space iNT𝕵 }$$ |
 | - | - |
 </div>
 
