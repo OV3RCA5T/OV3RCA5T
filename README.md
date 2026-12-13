@@ -25,11 +25,11 @@ README is a wip
 </div>‎‎
 
 
-<div align="right">
+<div align="left">
   
-![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3)
+| ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#994200} sp/so 478}$$ |
+| - | - |
 </div>
-
 
 
 
