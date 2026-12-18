@@ -28,7 +28,7 @@ watch me slowly learn how to make my readmes prettier
 </div>‎‎
 
 
-<div align="left">
+<div align="center">
   
 | ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
 | - | - |
