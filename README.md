@@ -1,36 +1,42 @@
 # <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20"> COLOR MY [TREE](https://colormytree.me/2026/01KBS0Q8K483XPT2B098X563XC) ⭐️
 
-## hi! my name is Michael and I FRESAKSIGN HATE FINALS OHHHH MYMYY FREAAAAAAAKKKKKKKIIIIJNNNNNNGGGG SUNSHOWERS ON A WARM DAY #1 FINALS HATREEEEEEERRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+<img src="https://i.postimg.cc/mrV8nT8n/IMG-7247.png" align="left" width="200px"><br>
 
 <div align="center">
 
-<img align="left" src="https://camo.githubusercontent.com/81b171099d79d0146d35c1d65af052e9a95b5a1a2bc88580864714cb86eed328/68747470733a2f2f66696c65732e636174626f782e6d6f652f307a7370686e2e706e67" width="200px" alt="image" />
+<img align="left" src="https://github.com/OV3RCA5T/IMAGES1/blob/main/images%20(5).jpeg?raw=true" width="200px" alt="image" />
 
-![Label](https://img.shields.io/badge/F--14_TOMCAT_LOVER-2E2B1B?style=for-the-badge)
-![](https://komarev.com/ghpvc/?username=ZEROHORIZONS&style=for-the-badge&color=B53000&label=F-22)
-![Label](https://img.shields.io/badge/merry_christmas-DE6F2F?style=for-the-badge)
+![Label](https://img.shields.io/badge/F--14_TOMCAT_LOVER-2D0054?style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=ZEROHORIZONS&style=for-the-badge&color=8BD95D&label=F-22)
+![Label](https://img.shields.io/badge/merry_christmas-FF5CE4?style=for-the-badge)
 
-<img src="https://i.postimg.cc/j5KFgynr/brown.gif" align=center width="200">
+<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/8535a2cec5cf7aeaacbecf8e0f16fe22.png?raw=true" align=center width="200">
+<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/2da50f28953de2f7a09aae042ccee5a7_2834728376604397289.webp?raw=true" align="center" width="190">
+
 &nbsp;
 
 watch me slowly learn how to make my readmes prettier
 
-| [SEND GIMMICKS](https://brigadier.straw.page) | [ATABOOK](https://wheatley.atabook.org) | [PRNS.CC](https://pronouns.cc/@Wheatley) |
+| [NEW STRAWPAGE!](https://mizisualentine.straw.page) | [ATABOOK](https://wheatley.atabook.org) | [PRNS.CC](https://pronouns.cc/@Wheatley) |
 | - | - | - |
 
-<img src="https://i.postimg.cc/4xRm9Yps/white_8.webp" width="50">
-<img src="https://i.postimg.cc/tJXsjfZq/white_11.png" width="50">
-<img src="https://i.postimg.cc/C1vgR6rL/white_18.png" width="50">
+<img src="https://i.postimg.cc/Z5bTrpsD/scrap_pink.webp" width="50">
+<img src="https://i.postimg.cc/d3rt7Y1R/white_22.webp" width="50">
+<img src="https://i.postimg.cc/90dCmY8J/pink-47.png" width="50">
 <img src="https://crowsfeat.wordpress.com/wp-content/uploads/2022/05/tenor-1.gif" width="50">
-  
-README is a wip
+
 </div>‎‎
 
 
 <div align="left">
   
-| ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#994200} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#bf6d08} 9.14 \space iNT𝕵 }$$ |
+| ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
 | - | - |
+
+<div align="center">
+<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/tumblr_32e370525cf64c487795754992c4b25b_fed69342_100.webp?raw=true">
+<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/tumblr_ac0fdc8f1ee2ca7b34a61a1ae82faf4e_af4cdd69_100.png?raw=true">
+<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/tumblr_e38eb2efae0b83137b476ecb08b00598_4653be52_100.webp?raw=true">
 </div>
 
 
