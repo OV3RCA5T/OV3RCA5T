@@ -23,14 +23,15 @@ watch me slowly learn how to make my readmes prettier
 <img src="https://i.postimg.cc/Z5bTrpsD/scrap_pink.webp" width="50">
 <img src="https://i.postimg.cc/d3rt7Y1R/white_22.webp" width="50">
 <img src="https://i.postimg.cc/90dCmY8J/pink-47.png" width="50">
-<img src="https://crowsfeat.wordpress.com/wp-content/uploads/2022/05/tenor-1.gif" width="50">
+<img src="https://i.postimg.cc/4yRZFv8w/pink.png" width="50">
+<img src="https://i.postimg.cc/pV3x13GK/pink.png" width="50">
 
 </div>‎‎
 
 
 <div align="center">
   
-| ![](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=clovereberry&theme=transparent&count=3) | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
+| <img src="https://static.wikia.nocookie.net/alien-stage/images/2/24/Mizi_full_body_render_%28Alien_Stage%29.png/revision/latest/scale-to-width-down/250?cb=20260826035307">  | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
 | - | - |
 
 <div align="center">
