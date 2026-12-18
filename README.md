@@ -15,7 +15,13 @@
 
 &nbsp;
 
-watch me slowly learn how to make my readmes prettier
+<details>
+<summary> update log 18/12/26 </summary>
+&nbsp;
+  
+Completely revamped General Strawpage, it has PonyTown info and yes it has more info about me
+  
+</details>
 
 | [GENERAL STRAWPAGE](https://cryptology.straw.page/home) | [FEMININE STRAWPAGE!](https://mizisualentine.straw.page) | [ATABOOK](https://wheatley.atabook.org) | [PRNS.CC](https://pronouns.cc/@Wheatley) |
 | - | - | - | - |
