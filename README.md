@@ -19,7 +19,8 @@
 <summary> update log 18/12/26 </summary>
 &nbsp;
   
-Completely revamped General Strawpage, it has PonyTown info and yes it has more info about me
+Completely revamped General Strawpage, it has PonyTown info and yes it has more info about me.
+Added New Feminine Strawpage for when I feel feminine.
   
 </details>
 
