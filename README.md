@@ -17,8 +17,8 @@
 
 watch me slowly learn how to make my readmes prettier
 
-| [NEW STRAWPAGE!](https://mizisualentine.straw.page) | [ATABOOK](https://wheatley.atabook.org) | [PRNS.CC](https://pronouns.cc/@Wheatley) |
-| - | - | - |
+| [GENERAL STRAWPAGE](https://cryptology.straw.page/home) | [FEMININE STRAWPAGE!](https://mizisualentine.straw.page) | [ATABOOK](https://wheatley.atabook.org) | [PRNS.CC](https://pronouns.cc/@Wheatley) |
+| - | - | - | - |
 
 <img src="https://i.postimg.cc/Z5bTrpsD/scrap_pink.webp" width="50">
 <img src="https://i.postimg.cc/d3rt7Y1R/white_22.webp" width="50">
