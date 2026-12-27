@@ -35,8 +35,8 @@ Added New Feminine Strawpage for when I feel feminine.
 <img src="https://i.redd.it/de8669a5xqmb1.png" width="50">
 <img src="https://minecraft.wiki/images/Raw_Salmon_JE2_BE2.png?db222" width="50">
 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/47/Bucket_of_Salmon_JE2_BE2.png/revision/latest/scale-to-width/360?cb=20200510234618" width="50">
-<img src="https://i.postimg.cc/4yRZFv8w/pink.png" width="50">
-<img src="https://i.postimg.cc/pV3x13GK/pink.png" width="50">
+<img src="https://minecraft.wiki/images/Totem_of_Undying_JE2_BE2.png?732e6" width="50">
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4d/Impulse_Command_Block_JE5_BE2.png/revision/latest?cb=20200307232151" width="50">
 
 </div>‎‎
 
