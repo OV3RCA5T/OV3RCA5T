@@ -43,13 +43,11 @@ Added New Feminine Strawpage for when I feel feminine.
 
 <div align="center">
   
-| <img src="https://media.tenor.com/3onwsCslhJwAAAAM/lifesteal-smp-lifesteal.gif">  | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
+| <img src="https://media.tenor.com/003h3VSnzmUAAAAM/spokeishere-lifesteal-smp.gif"> | placeholder |
 | - | - |
 
 <div align="center">
-<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/tumblr_32e370525cf64c487795754992c4b25b_fed69342_100.webp?raw=true">
-<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/tumblr_ac0fdc8f1ee2ca7b34a61a1ae82faf4e_af4cdd69_100.png?raw=true">
-<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/tumblr_e38eb2efae0b83137b476ecb08b00598_4653be52_100.webp?raw=true">
+placeholder
 </div>
 
 
