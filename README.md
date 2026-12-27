@@ -13,7 +13,6 @@
 
 <img src="https://github.com/OV3RCA5T/g/blob/main/Screenshot%202026-12-26%2010.27.11%20PM.png?raw=true" width="190">
 <img src="https://media.tenor.com/jWgTxGoetp8AAAAM/spoke-is-here.gif" width="158">
-<img src="https://i.postimg.cc/vHvJgTYD/Better-Image-1760984086724-Photoroom.png" width="100">
 
 &nbsp;
 
@@ -35,7 +34,7 @@ Added New Feminine Strawpage for when I feel feminine.
 
 <img src="https://i.redd.it/de8669a5xqmb1.png" width="50">
 <img src="https://minecraft.wiki/images/Raw_Salmon_JE2_BE2.png?db222" width="50">
-<img src="https://i.postimg.cc/90dCmY8J/pink-47.png" width="50">
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/47/Bucket_of_Salmon_JE2_BE2.png/revision/latest/scale-to-width/360?cb=20200510234618" width="50">
 <img src="https://i.postimg.cc/4yRZFv8w/pink.png" width="50">
 <img src="https://i.postimg.cc/pV3x13GK/pink.png" width="50">
 
@@ -44,7 +43,7 @@ Added New Feminine Strawpage for when I feel feminine.
 
 <div align="center">
   
-| <img src="https://static.wikia.nocookie.net/alien-stage/images/2/24/Mizi_full_body_render_%28Alien_Stage%29.png/revision/latest/scale-to-width-down/250?cb=20260826035307">  | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
+| <img src="https://media.tenor.com/3onwsCslhJwAAAAM/lifesteal-smp-lifesteal.gif">  | $${\color{#FF24FB} sp/so \space (4w3)78 \space Chol-Phleg}$$ <br> $${\color{#a30bd6} 9.14 \space iNT𝕵 }$$ |
 | - | - |
 
 <div align="center">
