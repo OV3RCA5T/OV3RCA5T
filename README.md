@@ -1,6 +1,6 @@
 # <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20"> COLOR MY [TREE](https://colormytree.me/2026/01KBS0Q8K483XPT2B098X563XC) ⭐️ TYSM for everyone who signed 🩷🩷🩷
 
-<img src="https://i.postimg.cc/mrV8nT8n/IMG-7247.png" align="left" width="200px"><br>
+<img src="https://i.postimg.cc/hPKrdqfv/9f92ae103d74076e30769fd67f863c7c-Photoroom.png" align="left" width="180px"><br>
 
 <div align="center">
 
@@ -12,11 +12,14 @@
 
 <img src="https://github.com/OV3RCA5T/g/blob/main/Screenshot%202026-12-26%2010.27.11%20PM.png?raw=true" width="190">
 <img src="https://media.tenor.com/jWgTxGoetp8AAAAM/spoke-is-here.gif" width="158">
+<img src="https://i.postimg.cc/vHvJgTYD/Better-Image-1760984086724-Photoroom.png" width="100">
 
 &nbsp;
 
 <details>
 <summary> update log 26/12/26 </summary>
+&nbsp;
+  
 &nbsp;
   
 26/12/26 <br> Updated Color my Tree message
@@ -29,8 +32,8 @@ Added New Feminine Strawpage for when I feel feminine.
 | [GENERAL STRAWPAGE](https://cryptology.straw.page/home) | [FEMININE STRAWPAGE!](https://mizisualentine.straw.page) | [ATABOOK](https://wheatley.atabook.org) | [PRNS.CC](https://pronouns.cc/@Wheatley) |
 | - | - | - | - |
 
-<img src="https://i.postimg.cc/Z5bTrpsD/scrap_pink.webp" width="50">
-<img src="https://i.postimg.cc/d3rt7Y1R/white_22.webp" width="50">
+<img src="https://i.redd.it/de8669a5xqmb1.png" width="50">
+<img src="https://minecraft.wiki/images/Raw_Salmon_JE2_BE2.png?db222" width="50">
 <img src="https://i.postimg.cc/90dCmY8J/pink-47.png" width="50">
 <img src="https://i.postimg.cc/4yRZFv8w/pink.png" width="50">
 <img src="https://i.postimg.cc/pV3x13GK/pink.png" width="50">
