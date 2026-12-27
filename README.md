@@ -11,7 +11,7 @@
 ![Label](https://img.shields.io/badge/merry_christmas-FF5CE4?style=for-the-badge)
 
 <img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/8535a2cec5cf7aeaacbecf8e0f16fe22.png?raw=true" align=center width="200">
-<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/2da50f28953de2f7a09aae042ccee5a7_2834728376604397289.webp?raw=true" align="center" width="190">
+<img src="https://media.tenor.com/jWgTxGoetp8AAAAM/spoke-is-here.gif" width="190">
 
 &nbsp;
 
