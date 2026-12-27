@@ -47,7 +47,7 @@ Added New Feminine Strawpage for when I feel feminine.
 | - | - |
 
 <div align="center">
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhkJcf6sC_ZgtgFIfM_dCiHml8nG4FpqTAGu6RdxGqDljM_nyZ0-G4Ciyv&s=10" width="60px"
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhkJcf6sC_ZgtgFIfM_dCiHml8nG4FpqTAGu6RdxGqDljM_nyZ0-G4Ciyv&s=10" width="60px">
 <img src="https://github.com/OV3RCA5T/g/blob/151699bb101f02d7b9e81f55beb45d045f27aa7d/45014b3f5b396be5f0dd6712e9bdae6f.jpg" width="60px">
 <img src="https://render.crafty.gg/2d/head/MinuteTech?size=512" width="60px">
 </div>
