@@ -4,14 +4,14 @@
 
 <div align="center">
 
-<img align="left" src="https://github.com/OV3RCA5T/IMAGES1/blob/main/images%20(5).jpeg?raw=true" width="200px" alt="image" />
+<img align="left" src="https://github.com/OV3RCA5T/g/blob/33a560e91e32393863c0d40c54326b580c02cf10/HaK9j8OWIAEskGq%20(1).png" width="200px" alt="image" />
 
-![Label](https://img.shields.io/badge/F--14_TOMCAT_LOVER-2D0054?style=for-the-badge)
-![](https://komarev.com/ghpvc/?username=ZEROHORIZONS&style=for-the-badge&color=8BD95D&label=F-22)
-![Label](https://img.shields.io/badge/merry_christmas-FF5CE4?style=for-the-badge)
+![Label](https://img.shields.io/badge/F--14_TOMCAT_LOVER-302b1d?style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=ZEROHORIZONS&style=for-the-badge&color=81a847&label=F-22)
+![Label](https://img.shields.io/badge/merry_christmas-c7c19d?style=for-the-badge)
 
-<img src="https://github.com/OV3RCA5T/IMAGES1/blob/main/8535a2cec5cf7aeaacbecf8e0f16fe22.png?raw=true" align=center width="200">
-<img src="https://media.tenor.com/jWgTxGoetp8AAAAM/spoke-is-here.gif" width="190">
+<img src="https://github.com/OV3RCA5T/g/blob/main/Screenshot%202026-12-26%2010.27.11%20PM.png?raw=true" width="190">
+<img src="https://media.tenor.com/jWgTxGoetp8AAAAM/spoke-is-here.gif" width="158">
 
 &nbsp;
 
