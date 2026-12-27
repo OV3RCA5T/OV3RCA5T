@@ -1,4 +1,4 @@
-# <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20"> COLOR MY [TREE](https://colormytree.me/2026/01KBS0Q8K483XPT2B098X563XC) ⭐️
+# <img src= "https://i.postimg.cc/yxhNXgz4/4015e982bf85bc1b5917e76cd85de173-Photoroom.png" width="20"> COLOR MY [TREE](https://colormytree.me/2026/01KBS0Q8K483XPT2B098X563XC) ⭐️ TYSM for everyone who signed 🩷🩷🩷
 
 <img src="https://i.postimg.cc/mrV8nT8n/IMG-7247.png" align="left" width="200px"><br>
 
@@ -16,10 +16,12 @@
 &nbsp;
 
 <details>
-<summary> update log 18/12/26 </summary>
+<summary> update log 26/12/26 </summary>
 &nbsp;
   
-Completely revamped General Strawpage, it has PonyTown info and yes it has more info about me.
+26/12/26 <br> Updated Color my Tree message
+
+18/12/26 <br> Completely revamped General Strawpage, it has PonyTown info and yes it has more info about me.
 Added New Feminine Strawpage for when I feel feminine.
   
 </details>
