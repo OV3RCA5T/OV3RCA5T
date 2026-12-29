@@ -16,8 +16,6 @@
 
 I am [jolly & nice](https://GitHub.com/PT-OF-CHRISTMAS) 🎶
 
-&nbsp;
-
 <details>
 <summary> update log 26/12/26 </summary>
 &nbsp;
