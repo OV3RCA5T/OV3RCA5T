@@ -14,6 +14,8 @@
 <img src="https://github.com/OV3RCA5T/g/blob/main/Screenshot%202026-12-26%2010.27.11%20PM.png?raw=true" width="190">
 <img src="https://media.tenor.com/jWgTxGoetp8AAAAM/spoke-is-here.gif" width="158">
 
+I am [jolly & nice](https://GitHub.com/PT-OF-CHRISTMAS) 🎶
+
 &nbsp;
 
 <details>
